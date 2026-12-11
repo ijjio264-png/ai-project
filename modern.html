@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сучасні нейромережі</title>
+    <link rel="icon" href="media/neural.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" onchange="saveTheme()" hidden>
+    <div class="page-wrapper">
+        <header>
+            <div class="header-top">
+                <span class="badge">HTML5 & CSS3</span>
+                <label for="theme-toggle" class="theme-btn">🌓 Світла / Темна тема</label>
+            </div>
+            <h1>Штучний інтелект: початок та сучасність</h1>
+        </header>
+
+        <nav class="sticky-nav">
+            <a href="index.html">Головна</a>
+            <a href="history.html">Історія та постаті</a>
+            <a href="modern.html" class="active">Сучасні нейромережі</a>
+            <a href="future.html">Плюси та ризики</a>
+        </nav>
+
+        <main>
+            <div class="quick-nav">
+                <span>На сторінці:</span>
+                <a href="#overview">Огляд моделей</a>
+                <a href="#interfaces">Інтерфейси</a>
+                <a href="#compare">Порівняння</a>
+                <a href="#audio">Аудіоогляд</a>
+            </div>
+
+            <section class="card" id="overview">
+                <h2>Сучасні нейромережі: ChatGPT, Google Gemini та Microsoft Copilot</h2>
+                <p>Сучасні генеративні нейромережі вивели взаємодію людини з комп’ютером на новий рівень — через природний діалог. Користувач може поставити запитання звичайною мовою, попросити написати текст, скласти план, пояснити правило, згенерувати ідею або допомогти з кодом. Це зробило складні технології доступними кожному без спеціальних технічних навичок.</p>
+                <p>Серед найвідоміших прикладів сучасного ШІ виділяють ChatGPT, Google Gemini та Microsoft Copilot. Кожен із цих помічників має свої сильні сторони: ChatGPT відомий універсальністю у створенні текстів, аналізі та генерації коду; Google Gemini тісно інтегрований в екосистему Google та працює з різними типами даних; а Microsoft Copilot вбудований у робочі інструменти та сервіси Microsoft, допомагаючи в офісній роботі, документах і пошуку.</p>
+            </section>
+
+            <section class="card" id="interfaces">
+                <h3>Інтерфейси сучасних ШІ-асистентів</h3>
+                <div class="flex-row" style="align-items: flex-start;">
+                    <div class="flex-col">
+                        <h4>ChatGPT</h4>
+                        <img src="media/chatgpt.jpg" alt="Інтерфейс ChatGPT">
+                        <p>Універсальний чат-бот від OpenAI для роботи з текстами, ідеями, перекладом та написанням коду.</p>
+                    </div>
+                    <div class="flex-col">
+                        <h4>Google Gemini</h4>
+                        <img src="media/gemini.jpg" alt="Інтерфейс Google Gemini">
+                        <p>Мультимодальний помічник від Google, який працює з текстом, зображеннями, кодом та сервісами Google.</p>
+                    </div>
+                    <div class="flex-col">
+                        <h4>Microsoft Copilot</h4>
+                        <img src="media/copilot.jpg" alt="Інтерфейс Microsoft Copilot">
+                        <p>ШІ-помічник, вбудований у Windows та офісні програми для швидкої роботи з документами й пошуку.</p>
+                    </div>
+                </div>
+                <p class="caption">Рис. 6, 7, 8. Порівняння інтерфейсів ChatGPT, Google Gemini та Microsoft Copilot</p>
+            </section>
+
+            <section class="card" id="compare">
+                <h3>Коротке порівняння популярних моделей</h3>
+                <table>
+                    <tr>
+                        <th>Нейромережа</th>
+                        <th>Розробник</th>
+                        <th>Головна особливість</th>
+                    </tr>
+                    <tr>
+                        <td>ChatGPT</td>
+                        <td>OpenAI</td>
+                        <td>Універсальна робота з текстом, ідеями, перекладом та кодом</td>
+                    </tr>
+                    <tr>
+                        <td>Google Gemini</td>
+                        <td>Google</td>
+                        <td>Мультимодальність та інтеграція із сервісами Google</td>
+                    </tr>
+                    <tr>
+                        <td>Microsoft Copilot</td>
+                        <td>Microsoft</td>
+                        <td>Вбудованість у систему Windows та офісні програми</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="card">
+                <h3>Основні можливості сучасних моделей</h3>
+                <p>Попри відмінності в інтерфейсах та екосистемах, усі ці сервіси об’єднує здатність швидко обробляти запити й ставати зручним цифровим асистентом щодня:</p>
+                <ul>
+                    <li>Створення чернеток, переклад та редагування текстів різними мовами.</li>
+                    <li>Пояснення складних навчальних тем простими словами.</li>
+                    <li>Написання, перевірка та пояснення програмного коду.</li>
+                    <li>Структурування великих обсягів інформації та пошук ідей.</li>
+                </ul>
+            </section>
+
+            <section class="card" id="audio">
+                <h3>Аудіоогляд розділу</h3>
+                <p>Прослухайте огляд сучасних ШІ-помічників:</p>
+                <audio controls src="media/audio3.mp3">
+                    Ваш браузер не підтримує відтворення аудіо.
+                </audio>
+            </section>
+        </main>
+
+        <a href="#" class="scroll-top-btn" title="На початок">↑</a>
+
+        <footer>
+            <p>Штучний інтелект — початок, сучасність і майбутнє | Виконали: Потяк Максим та Ориняк Захар (група П-13)</p>
+            <p><a href="#">↑ Повернутися на початок сторінки</a></p>
+        </footer>
+    </div>
+
+    <script>
+        var checkbox = document.getElementById("theme-toggle");
+
+        if (localStorage.getItem("theme") == "dark") {
+            checkbox.checked = true;
+        }
+
+        function saveTheme() {
+            if (checkbox.checked == true) {
+                localStorage.setItem("theme", "dark");
+            } else {
+                localStorage.setItem("theme", "light");
+            }
+        }
+    </script>
+</body>
+</html>

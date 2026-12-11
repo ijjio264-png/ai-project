@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Історія ШІ та Алан Тюрінг</title>
+    <link rel="icon" href="media/neural.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" onchange="saveTheme()" hidden>
+    <div class="page-wrapper">
+        <header>
+            <div class="header-top">
+                <span class="badge">HTML5 & CSS3</span>
+                <label for="theme-toggle" class="theme-btn">🌓 Світла / Темна тема</label>
+            </div>
+            <h1>Штучний інтелект: початок та сучасність</h1>
+        </header>
+
+        <nav class="sticky-nav">
+            <a href="index.html">Головна</a>
+            <a href="history.html" class="active">Історія та постаті</a>
+            <a href="modern.html">Сучасні нейромережі</a>
+            <a href="future.html">Плюси та ризики</a>
+        </nav>
+
+        <main>
+            <div class="quick-nav">
+                <span>На сторінці:</span>
+                <a href="#turing">Алан Тюрінг</a>
+                <a href="#dates">Таблиця дат</a>
+                <a href="#audio">Аудіоогляд</a>
+                <a href="#video">Відеоогляд</a>
+            </div>
+
+            <section class="card" id="turing">
+                <h2>Історія штучного інтелекту та Алан Тюрінг</h2>
+                <div class="flex-row">
+                    <div>
+                        <img src="media/turing.jpg" alt="Алан Тюрінг" class="portrait">
+                        <p class="caption">Рис. 3. Алан Тюрінг (1912–1954)</p>
+                    </div>
+                    <div class="flex-col">
+                        <p>Історія штучного інтелекту почалася в середині двадцятого століття, коли перші електронні комп’ютери лише з’являлися і могли виконувати переважно складні обчислення. У 1950 році британський математик і логік Алан Тюрінг опублікував знакову статтю, у якій поставив фундаментальне запитання: чи можуть машини мислити? Щоб уникнути суперечок про те, що саме вважати «мисленням», він запропонував практичний підхід — так званий тест Тюрінга, який оцінює здатність машини вести діалог так, щоб людині було важко відрізнити її від людини.</p>
+                        <p>Вже у 1956 році відбувся Дартмутський семінар, на якому з’явився офіційний термін «штучний інтелект». Саме цей період вважають народженням ШІ як окремого наукового напряму. Дослідники того часу були сповнені оптимізму й вірили, що незабаром машини зможуть розв’язувати більшість інтелектуальних задач, хоча на практиці бракувало обчислювальних потужностей і даних.</p>
+                    </div>
+                </div>
+                <p>Протягом наступних десятиліть розвиток ШІ відбувався хвилями: періоди швидкого прогресу й високих очікувань змінювалися так званими «зимами ШІ», коли фінансування та інтерес тимчасово спадали через обмеженість технологій. Лише з появою потужніших процесорів, інтернету, величезних обсягів даних та проривів у глибинному навчанні штучний інтелект вийшов на якісно новий рівень і став набагато потужнішим.</p>
+                <img src="media/timeline.jpg" alt="Хронологія розвитку штучного інтелекту">
+                <p class="caption">Рис. 4. Хронологія розвитку штучного інтелекту</p>
+            </section>
+
+            <section class="card" id="dates">
+                <h3>Ключові дати розвитку ШІ</h3>
+                <img src="media/deepblue.jpg" alt="Гаррі Каспаров проти IBM Deep Blue">
+                <p class="caption">Рис. 5. Шаховий поєдинок Гаррі Каспарова проти IBM Deep Blue, 1997 рік</p>
+
+                <table>
+                    <tr>
+                        <th>Рік</th>
+                        <th>Подія</th>
+                        <th>Значення для технології</th>
+                    </tr>
+                    <tr>
+                        <td>1950</td>
+                        <td>Тест Тюрінга</td>
+                        <td>Алан Тюрінг запропонував критерій оцінки «мислення» машини</td>
+                    </tr>
+                    <tr>
+                        <td>1956</td>
+                        <td>Дартмутський семінар</td>
+                        <td>Офіційно введено термін «штучний інтелект»</td>
+                    </tr>
+                    <tr>
+                        <td>1997</td>
+                        <td>Перемога Deep Blue</td>
+                        <td>Комп’ютер уперше обіграв чемпіона світу з шахів Гаррі Каспарова</td>
+                    </tr>
+                    <tr>
+                        <td>2012–2025</td>
+                        <td>Ера глибинного навчання</td>
+                        <td>Стрімкий розвиток нейромереж та генеративних моделей (GPT, Gemini)</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section class="card" id="audio">
+                <h3>Аудіоогляд розділу</h3>
+                <p>Озвучення історії становлення штучного інтелекту:</p>
+                <audio controls src="media/audio2.mp3">
+                    Ваш браузер не підтримує відтворення аудіо.
+                </audio>
+            </section>
+
+            <section class="card" id="video">
+                <h3>Відео: Еволюція штучного інтелекту</h3>
+                <p>Короткий огляд розвитку ШІ від 1950-х років до сьогодення:</p>
+                <video controls src="media/my_video.mp4">
+                    Ваш браузер не підтримує відтворення відео.
+                </video>
+            </section>
+        </main>
+
+        <a href="#" class="scroll-top-btn" title="На початок">↑</a>
+
+        <footer>
+            <p>Штучний інтелект — початок, сучасність і майбутнє | Виконали: Потяк Максим та Ориняк Захар (група П-13)</p>
+            <p><a href="#">↑ Повернутися на початок сторінки</a></p>
+        </footer>
+    </div>
+
+    <script>
+        var checkbox = document.getElementById("theme-toggle");
+
+        if (localStorage.getItem("theme") == "dark") {
+            checkbox.checked = true;
+        }
+
+        function saveTheme() {
+            if (checkbox.checked == true) {
+                localStorage.setItem("theme", "dark");
+            } else {
+                localStorage.setItem("theme", "light");
+            }
+        }
+    </script>
+</body>
+</html>

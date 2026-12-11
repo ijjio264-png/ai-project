@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Штучний інтелект: початок та сучасність</title>
+    <link rel="icon" href="media/neural.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" onchange="saveTheme()" hidden>
+    <div class="page-wrapper">
+        <header>
+            <div class="header-top">
+                <span class="badge">HTML5 & CSS3</span>
+                <label for="theme-toggle" class="theme-btn">🌓 Світла / Темна тема</label>
+            </div>
+            <h1>Штучний інтелект: початок та сучасність</h1>
+        </header>
+
+        <nav class="sticky-nav">
+            <a href="index.html" class="active">Головна</a>
+            <a href="history.html">Історія та постаті</a>
+            <a href="modern.html">Сучасні нейромережі</a>
+            <a href="future.html">Плюси та ризики</a>
+        </nav>
+
+        <main>
+            <div class="quick-nav">
+                <span>На сторінці:</span>
+                <a href="#about">Що таке ШІ</a>
+                <a href="#spheres">Сфери застосування</a>
+                <a href="#audio">Аудіоогляд</a>
+                <a href="#sitemap">Карта сайту</a>
+            </div>
+
+            <section class="card" id="about">
+                <h2>Що таке штучний інтелект</h2>
+                <p>Штучний інтелект (ШІ) — це сукупність комп’ютерних систем і алгоритмів, які здатні виконувати завдання, що зазвичай потребують людського інтелекту. До таких завдань належать розпізнавання мови та зображень, аналіз великих масивів даних, переклад текстів, прийняття рішень і створення нового контенту. Замість жорсткого виконання лише заздалегідь прописаних правил сучасні системи часто навчаються на прикладах і знаходять закономірності самостійно.</p>
+
+                <div class="flex-row">
+                    <div class="flex-col">
+                        <p>Ключову роль у розвитку ШІ відіграють машинне навчання та нейронні мережі. Нейронні мережі умовно нагадують принципи роботи людського мозку: вони складаються з багатьох взаємопов’язаних вузлів, які обробляють інформацію шарами та коригують свої параметри під час тренування. Завдяки цьому моделі можуть не просто шукати готові відповіді, а й узагальнювати знання та застосовувати їх у нових ситуаціях.</p>
+                    </div>
+                    <div class="flex-col">
+                        <img src="media/neural.jpg" alt="Схема будови нейронної мережі">
+                        <p class="caption">Рис. 1. Схема будови та роботи нейронної мережі</p>
+                    </div>
+                </div>
+
+                <p>Сьогодні штучний інтелект став однією з найважливіших технологій сучасного світу. Він активно працює в медицині для допомоги в діагностиці та аналізі знімків, в освіті як персональний помічник для пояснення складних тем, а також у транспорті, бізнесі, програмуванні та повсякденному житті. Для багатьох людей ШІ вже перетворився на звичний інструмент, який економить час і допомагає швидше впорюватися з рутиною.</p>
+            </section>
+
+            <section class="card" id="spheres">
+                <h3>Сфери застосування штучного інтелекту</h3>
+                <img src="media/ai_spheres.jpg" alt="Сфери застосування ШІ">
+                <p class="caption">Рис. 2. Ключові сфери практичного застосування ШІ</p>
+
+                <div class="stat-item">
+                    <div class="stat-label"><span>ІТ та розробка програм</span><span>90%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label"><span>Медицина та діагностика</span><span>80%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-label"><span>Освіта та навчання</span><span>75%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 75%;"></div></div>
+                </div>
+            </section>
+
+            <section class="card" id="audio">
+                <h3>Аудіоогляд розділу</h3>
+                <p>Прослухайте коротке озвучення основних понять про штучний інтелект:</p>
+                <audio controls src="media/my_audio.mp3">
+                    Ваш браузер не підтримує відтворення аудіо.
+                </audio>
+            </section>
+
+            <section class="card" id="sitemap">
+                <h3>Карта сайту</h3>
+                <p>Короткий путівник по всіх розділах сайту:</p>
+                <ul class="sitemap">
+                    <li><a href="index.html">Головна</a> — базові поняття про ШІ та принцип роботи нейронних мереж.</li>
+                    <li><a href="history.html">Історія та постаті</a> — тест Алана Тюрінга, таблиця ключових дат та відеоогляд.</li>
+                    <li><a href="modern.html">Сучасні нейромережі</a> — огляд можливостей ChatGPT, Google Gemini та Microsoft Copilot.</li>
+                    <li><a href="future.html">Плюси та ризики</a> — переваги технології, галюцинації моделей та захист від діпфейків.</li>
+                </ul>
+            </section>
+        </main>
+
+        <a href="#" class="scroll-top-btn" title="На початок">↑</a>
+
+        <footer>
+            <p>Штучний інтелект — початок, сучасність і майбутнє | Виконали: Потяк Максим та Ориняк Захар (група П-13)</p>
+            <p><a href="#">↑ Повернутися на початок сторінки</a></p>
+        </footer>
+    </div>
+
+    <script>
+        var checkbox = document.getElementById("theme-toggle");
+
+        if (localStorage.getItem("theme") == "dark") {
+            checkbox.checked = true;
+        }
+
+        function saveTheme() {
+            if (checkbox.checked == true) {
+                localStorage.setItem("theme", "dark");
+            } else {
+                localStorage.setItem("theme", "light");
+            }
+        }
+    </script>
+</body>
+</html>
