@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <input type="checkbox" id="theme-toggle" onchange="saveTheme()" hidden>
+    <input type="checkbox" id="theme-toggle" onchange="saveTheme()" checked hidden>
     <div class="page-wrapper">
         <header>
             <div class="header-top">
@@ -98,20 +98,20 @@
         </footer>
     </div>
 
-    <script>
-        var checkbox = document.getElementById("theme-toggle");
+	<script>
+		var checkbox = document.getElementById("theme-toggle");
+		
+		if (localStorage.getItem("theme") == "light") {
+			checkbox.checked = false;
+		}
 
-        if (localStorage.getItem("theme") == "dark") {
-            checkbox.checked = true;
-        }
-
-        function saveTheme() {
-            if (checkbox.checked == true) {
-                localStorage.setItem("theme", "dark");
-            } else {
-                localStorage.setItem("theme", "light");
-            }
-        }
-    </script>
+		function saveTheme() {
+			if (checkbox.checked == true) {
+            localStorage.setItem("theme", "dark");
+			} else {
+            localStorage.setItem("theme", "light");
+			}
+		}
+	</script>
 </body>
 </html>
